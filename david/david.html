@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>David Ifemeje | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box;}
+    body {font-family:'Inter', sans-serif; background:#0f172a; color:#e2e8f0;}
+
+    header {
+      height:100vh;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      background:linear-gradient(135deg,#020617,#0f172a);
+    }
+
+    h1 {font-size:3rem;}
+    p.subtitle {margin-top:10px; color:#94a3b8;}
+
+    .btn {
+      margin-top:20px;
+      padding:12px 24px;
+      background:#38bdf8;
+      border:none;
+      border-radius:8px;
+      color:#020617;
+      font-weight:600;
+      cursor:pointer;
+    }
+
+    section {padding:60px 20px; max-width:1000px; margin:auto;}
+
+    h2 {color:#38bdf8; margin-bottom:20px;}
+
+    .grid {display:grid; gap:20px;}
+    .grid-2 {grid-template-columns:repeat(auto-fit,minmax(250px,1fr));}
+
+    .card {
+      background:#1e293b;
+      padding:20px;
+      border-radius:16px;
+      transition:0.3s;
+    }
+
+    .card:hover {transform:translateY(-5px);}
+
+    ul {padding-left:20px;}
+
+    footer {text-align:center; padding:30px; color:#94a3b8;}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>David Ifemeje</h1>
+  <p class="subtitle">Mechatronics Engineer • Robotics • Embedded Systems</p>
+  <a href="#projects"><button class="btn">View My Work</button></a>
+</header>
+
+<section>
+  <h2>About Me</h2>
+  <div class="card">
+    <p>I am a Mechatronics Engineering student passionate about building intelligent systems using electronics, programming, and mechanical design. I focus on solving real-world problems through automation and embedded systems.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <div class="grid grid-2">
+    <div class="card">
+      <h3>Programming</h3>
+      <p>Arduino (C/C++)</p>
+    </div>
+    <div class="card">
+      <h3>Electronics</h3>
+      <p>Circuit Design, Soldering</p>
+    </div>
+    <div class="card">
+      <h3>Systems</h3>
+      <p>Sensor Integration, Embedded Systems</p>
+    </div>
+    <div class="card">
+      <h3>Other</h3>
+      <p>Troubleshooting, Debugging</p>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Smart Automation System</h3>
+      <p>Built an Arduino-based system that automates responses based on sensor input.</p>
+    </div>
+    <div class="card">
+      <h3>Obstacle Detection System</h3>
+      <p>Developed a real-time detection system using ultrasonic sensors.</p>
+    </div>
+    <div class="card">
+      <h3>Electronic Circuit Prototyping</h3>
+      <p>Designed and tested circuits, identifying and fixing faults.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <div class="card">
+    <p>📞 +234 9158200597</p>
+    <p>📧 ifemejed@gmail.com</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 David Ifemeje • Built with passion</p>
+</footer>
+
+</body>
+</html>
